@@ -1,0 +1,20 @@
+/* Custom styles for the shopping agent */
+.product-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 8px 0;
+    background: #fafafa;
+}
+.product-card:hover {
+    border-color: #ff4d4f;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.price-high {
+    color: #ff4d4f;
+    font-weight: bold;
+}
+.price-normal {
+    color: #52c41a;
+    font-weight: bold;
+}

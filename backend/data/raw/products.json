@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "phone_001",
+    "name": "三星 Galaxy A55",
+    "brand": "三星",
+    "category": "手机",
+    "price": 6580.0,
+    "description": "三星 Galaxy A55，搭载6.82英寸OLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.82英寸OLED屏幕 | 120Hz刷新率 | 5000mAh电池 | 支持100W有线+50W无线充电",
+    "features": [
+      "长焦镜头",
+      "LTPO自适应刷新",
+      "无线充电",
+      "屏下指纹"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_002",
+    "name": "三星 Galaxy Z Flip6",
+    "brand": "三星",
+    "category": "手机",
+    "price": 2440.0,
+    "description": "三星 Galaxy Z Flip6，搭载6.8英寸屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.8英寸屏幕 | 144Hz刷新率 | 5000mAh电池 | 80W快充",
+    "features": [
+      "北斗卫星消息",
+      "大底主摄",
+      "高刷屏幕"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_003",
+    "name": "三星 Galaxy Z Flip6",
+    "brand": "三星",
+    "category": "手机",
+    "price": 3400.0,
+    "description": "三星 Galaxy Z Flip6，搭载6.73英寸AMOLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.73英寸AMOLED屏幕 | LTPO 1-120Hz | 4800mAh电池 | 88W有线快充",
+    "features": [
+      "LTPO自适应刷新",
+      "屏下指纹",
+      "100W快充",
+      "无线充电",
+      "高刷屏幕"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_004",
+    "name": "华为 Mate 60 Pro",
+    "brand": "华为",
+    "category": "手机",
+    "price": 5590.0,
+    "description": "华为 Mate 60 Pro，搭载6.8英寸屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.8英寸屏幕 | 144Hz刷新率 | 5000mAh电池 | 80W快充",
+    "features": [
+      "IP68防水",
+      "AI影像",
+      "无线充电",
+      "LTPO自适应刷新"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_005",
+    "name": "OPPO Reno12 Pro",
+    "brand": "OPPO",
+    "category": "手机",
+    "price": 5640.0,
+    "description": "OPPO Reno12 Pro，搭载6.8英寸屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.8英寸屏幕 | 144Hz刷新率 | 5000mAh电池 | 80W快充",
+    "features": [
+      "长焦镜头",
+      "旗舰芯片",
+      "IP68防水",
+      "AI影像"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_006",
+    "name": "OPPO Find X7 Ultra",
+    "brand": "OPPO",
+    "category": "手机",
+    "price": 6700.0,
+    "description": "OPPO Find X7 Ultra，搭载6.8英寸屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.8英寸屏幕 | 144Hz刷新率 | 5000mAh电池 | 80W快充",
+    "features": [
+      "可变光圈",
+      "屏下指纹",
+      "昆仑玻璃",
+      "AI影像"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_007",
+    "name": "OPPO Reno12 Pro",
+    "brand": "OPPO",
+    "category": "手机",
+    "price": 8490.0,
+    "description": "OPPO Reno12 Pro，搭载6.73英寸AMOLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.73英寸AMOLED屏幕 | LTPO 1-120Hz | 4800mAh电池 | 88W有线快充",
+    "features": [
+      "可变光圈",
+      "100W快充",
+      "长焦镜头"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_008",
+    "name": "OPPO Find X7 Ultra",
+    "brand": "OPPO",
+    "category": "手机",
+    "price": 5370.0,
+    "description": "OPPO Find X7 Ultra，搭载6.82英寸OLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.82英寸OLED屏幕 | 120Hz刷新率 | 5000mAh电池 | 支持100W有线+50W无线充电",
+    "features": [
+      "屏下指纹",
+      "北斗卫星消息",
+      "高刷屏幕",
+      "卫星通信",
+      "大底主摄"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_009",
+    "name": "OPPO Find N4 Flip",
+    "brand": "OPPO",
+    "category": "手机",
+    "price": 8670.0,
+    "description": "OPPO Find N4 Flip，搭载6.67英寸屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.67英寸屏幕 | 120Hz刷新率 | 5500mAh电池 | 120W超级闪充",
+    "features": [
+      "北斗卫星消息",
+      "长焦镜头",
+      "昆仑玻璃",
+      "无线充电",
+      "IP68防水"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_010",
+    "name": "vivo iQOO Neo9 Pro",
+    "brand": "vivo",
+    "category": "手机",
+    "price": 8760.0,
+    "description": "vivo iQOO Neo9 Pro，搭载6.73英寸AMOLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.73英寸AMOLED屏幕 | LTPO 1-120Hz | 4800mAh电池 | 88W有线快充",
+    "features": [
+      "LTPO自适应刷新",
+      "屏下指纹",
+      "AI影像",
+      "高频PWM调光",
+      "无线充电"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_011",
+    "name": "小米 MIX Fold 4",
+    "brand": "小米",
+    "category": "手机",
+    "price": 4750.0,
+    "description": "小米 MIX Fold 4，搭载6.73英寸AMOLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.73英寸AMOLED屏幕 | LTPO 1-120Hz | 4800mAh电池 | 88W有线快充",
+    "features": [
+      "可变光圈",
+      "屏下指纹",
+      "北斗卫星消息",
+      "无线充电"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_012",
+    "name": "vivo X200 Pro",
+    "brand": "vivo",
+    "category": "手机",
+    "price": 5440.0,
+    "description": "vivo X200 Pro，搭载6.73英寸AMOLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.73英寸AMOLED屏幕 | LTPO 1-120Hz | 4800mAh电池 | 88W有线快充",
+    "features": [
+      "屏下指纹",
+      "大底主摄",
+      "北斗卫星消息",
+      "AI影像"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_013",
+    "name": "华为 Pura 70 Pro",
+    "brand": "华为",
+    "category": "手机",
+    "price": 8230.0,
+    "description": "华为 Pura 70 Pro，搭载6.67英寸屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.67英寸屏幕 | 120Hz刷新率 | 5500mAh电池 | 120W超级闪充",
+    "features": [
+      "大底主摄",
+      "IP68防水",
+      "AI影像"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_014",
+    "name": "小米 14 Ultra",
+    "brand": "小米",
+    "category": "手机",
+    "price": 1830.0,
+    "description": "小米 14 Ultra，搭载6.73英寸AMOLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.73英寸AMOLED屏幕 | LTPO 1-120Hz | 4800mAh电池 | 88W有线快充",
+    "features": [
+      "卫星通信",
+      "大底主摄",
+      "旗舰芯片",
+      "IP68防水"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_015",
+    "name": "荣耀 Magic V3",
+    "brand": "荣耀",
+    "category": "手机",
+    "price": 1310.0,
+    "description": "荣耀 Magic V3，搭载6.82英寸OLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.82英寸OLED屏幕 | 120Hz刷新率 | 5000mAh电池 | 支持100W有线+50W无线充电",
+    "features": [
+      "大底主摄",
+      "昆仑玻璃",
+      "屏下指纹",
+      "可变光圈"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_016",
+    "name": "华为 Pura 70 Pro",
+    "brand": "华为",
+    "category": "手机",
+    "price": 3230.0,
+    "description": "华为 Pura 70 Pro，搭载6.82英寸OLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.82英寸OLED屏幕 | 120Hz刷新率 | 5000mAh电池 | 支持100W有线+50W无线充电",
+    "features": [
+      "LTPO自适应刷新",
+      "屏下指纹",
+      "大底主摄",
+      "北斗卫星消息"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_017",
+    "name": "华为 Mate 60 Pro",
+    "brand": "华为",
+    "category": "手机",
+    "price": 7680.0,
+    "description": "华为 Mate 60 Pro，搭载6.82英寸OLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.82英寸OLED屏幕 | 120Hz刷新率 | 5000mAh电池 | 支持100W有线+50W无线充电",
+    "features": [
+      "屏下指纹",
+      "大底主摄",
+      "可变光圈"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_018",
+    "name": "三星 Galaxy S25 Ultra",
+    "brand": "三星",
+    "category": "手机",
+    "price": 4410.0,
+    "description": "三星 Galaxy S25 Ultra，搭载6.8英寸屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.8英寸屏幕 | 144Hz刷新率 | 5000mAh电池 | 80W快充",
+    "features": [
+      "北斗卫星消息",
+      "昆仑玻璃",
+      "无线充电"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_019",
+    "name": "荣耀 X50 GT",
+    "brand": "荣耀",
+    "category": "手机",
+    "price": 4350.0,
+    "description": "荣耀 X50 GT，搭载6.73英寸AMOLED屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.73英寸AMOLED屏幕 | LTPO 1-120Hz | 4800mAh电池 | 88W有线快充",
+    "features": [
+      "LTPO自适应刷新",
+      "高刷屏幕",
+      "无线充电",
+      "旗舰芯片"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "phone_020",
+    "name": "华为 Mate 60 Pro",
+    "brand": "华为",
+    "category": "手机",
+    "price": 4840.0,
+    "description": "华为 Mate 60 Pro，搭载6.67英寸屏幕，性能强劲，拍照出色，适合日常使用和游戏娱乐。",
+    "specifications": "6.67英寸屏幕 | 120Hz刷新率 | 5500mAh电池 | 120W超级闪充",
+    "features": [
+      "无线充电",
+      "旗舰芯片",
+      "LTPO自适应刷新",
+      "长焦镜头"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_001",
+    "name": "小米 Xiaomi Book Air 14",
+    "brand": "小米",
+    "category": "笔记本电脑",
+    "price": 9060.0,
+    "description": "小米 Xiaomi Book Air 14，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "高分高刷屏",
+      "32GB大内存",
+      "背光键盘"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_002",
+    "name": "华为 MateBook X Pro",
+    "brand": "华为",
+    "category": "笔记本电脑",
+    "price": 8880.0,
+    "description": "华为 MateBook X Pro，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "指纹电源键",
+      "人脸识别",
+      "双雷电4",
+      "长续航"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_003",
+    "name": "Apple MacBook Pro 14 M4",
+    "brand": "Apple",
+    "category": "笔记本电脑",
+    "price": 8950.0,
+    "description": "Apple MacBook Pro 14 M4，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "Wi-Fi 7",
+      "背光键盘",
+      "高分高刷屏",
+      "1TB高速固态"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_004",
+    "name": "华为 MateBook 14",
+    "brand": "华为",
+    "category": "笔记本电脑",
+    "price": 9830.0,
+    "description": "华为 MateBook 14，14英寸2.8K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸2.8K屏 | Intel Core Ultra 7 | 16GB RAM | 1TB SSD | 65Wh电池",
+    "features": [
+      "指纹电源键",
+      "OLED屏幕",
+      "Wi-Fi 7",
+      "背光键盘"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_005",
+    "name": "华硕 灵耀14 2024",
+    "brand": "华硕",
+    "category": "笔记本电脑",
+    "price": 9480.0,
+    "description": "华硕 灵耀14 2024，14英寸2.8K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸2.8K屏 | Intel Core Ultra 7 | 16GB RAM | 1TB SSD | 65Wh电池",
+    "features": [
+      "双雷电4",
+      "长续航",
+      "32GB大内存"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_006",
+    "name": "华为 MateBook X Pro",
+    "brand": "华为",
+    "category": "笔记本电脑",
+    "price": 11100.0,
+    "description": "华为 MateBook X Pro，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "OLED屏幕",
+      "触控屏",
+      "1TB高速固态",
+      "独立显卡"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_007",
+    "name": "小米 RedmiBook Pro 16",
+    "brand": "小米",
+    "category": "笔记本电脑",
+    "price": 5220.0,
+    "description": "小米 RedmiBook Pro 16，14英寸2.8K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸2.8K屏 | Intel Core Ultra 7 | 16GB RAM | 1TB SSD | 65Wh电池",
+    "features": [
+      "指纹电源键",
+      "轻薄金属机身",
+      "触控屏"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_008",
+    "name": "惠普 暗影精灵10",
+    "brand": "惠普",
+    "category": "笔记本电脑",
+    "price": 6870.0,
+    "description": "惠普 暗影精灵10，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "轻薄金属机身",
+      "满血性能释放",
+      "Wi-Fi 7",
+      "32GB大内存",
+      "液金散热"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_009",
+    "name": "华硕 天选5 Pro",
+    "brand": "华硕",
+    "category": "笔记本电脑",
+    "price": 5550.0,
+    "description": "华硕 天选5 Pro，16英寸2.5K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "16英寸2.5K屏 | AMD Ryzen 9 | 16GB RAM | 512GB SSD | RTX 4060独显",
+    "features": [
+      "长续航",
+      "独立显卡",
+      "1TB高速固态"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_010",
+    "name": "联想 Yoga 14s",
+    "brand": "联想",
+    "category": "笔记本电脑",
+    "price": 10930.0,
+    "description": "联想 Yoga 14s，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "人脸识别",
+      "Wi-Fi 7",
+      "满血性能释放",
+      "双雷电4"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_011",
+    "name": "惠普 暗影精灵10",
+    "brand": "惠普",
+    "category": "笔记本电脑",
+    "price": 5960.0,
+    "description": "惠普 暗影精灵10，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "人脸识别",
+      "32GB大内存",
+      "OLED屏幕",
+      "长续航",
+      "双雷电4"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_012",
+    "name": "惠普 星Book Pro 14",
+    "brand": "惠普",
+    "category": "笔记本电脑",
+    "price": 3780.0,
+    "description": "惠普 星Book Pro 14，16英寸2.5K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "16英寸2.5K屏 | AMD Ryzen 9 | 16GB RAM | 512GB SSD | RTX 4060独显",
+    "features": [
+      "背光键盘",
+      "长续航",
+      "触控屏"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_013",
+    "name": "小米 Xiaomi Book Air 14",
+    "brand": "小米",
+    "category": "笔记本电脑",
+    "price": 11470.0,
+    "description": "小米 Xiaomi Book Air 14，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "1TB高速固态",
+      "32GB大内存",
+      "满血性能释放"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_014",
+    "name": "Apple MacBook Pro 16 M4",
+    "brand": "Apple",
+    "category": "笔记本电脑",
+    "price": 10940.0,
+    "description": "Apple MacBook Pro 16 M4，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "背光键盘",
+      "32GB大内存",
+      "1TB高速固态",
+      "OLED屏幕"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_015",
+    "name": "Apple MacBook Pro 16 M4",
+    "brand": "Apple",
+    "category": "笔记本电脑",
+    "price": 11600.0,
+    "description": "Apple MacBook Pro 16 M4，16英寸2.5K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "16英寸2.5K屏 | AMD Ryzen 9 | 16GB RAM | 512GB SSD | RTX 4060独显",
+    "features": [
+      "满血性能释放",
+      "32GB大内存",
+      "背光键盘"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_016",
+    "name": "联想 ThinkBook 16+",
+    "brand": "联想",
+    "category": "笔记本电脑",
+    "price": 5980.0,
+    "description": "联想 ThinkBook 16+，14英寸2.8K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸2.8K屏 | Intel Core Ultra 7 | 16GB RAM | 1TB SSD | 65Wh电池",
+    "features": [
+      "背光键盘",
+      "Wi-Fi 7",
+      "1TB高速固态"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_017",
+    "name": "Apple MacBook Pro 14 M4",
+    "brand": "Apple",
+    "category": "笔记本电脑",
+    "price": 5290.0,
+    "description": "Apple MacBook Pro 14 M4，14英寸2.8K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸2.8K屏 | Intel Core Ultra 7 | 16GB RAM | 1TB SSD | 65Wh电池",
+    "features": [
+      "高分高刷屏",
+      "背光键盘",
+      "液金散热",
+      "OLED屏幕"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_018",
+    "name": "惠普 战99",
+    "brand": "惠普",
+    "category": "笔记本电脑",
+    "price": 8450.0,
+    "description": "惠普 战99，16英寸2.5K屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "16英寸2.5K屏 | AMD Ryzen 9 | 16GB RAM | 512GB SSD | RTX 4060独显",
+    "features": [
+      "触控屏",
+      "轻薄金属机身",
+      "长续航"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_019",
+    "name": "华硕 无畏Pro15",
+    "brand": "华硕",
+    "category": "笔记本电脑",
+    "price": 11040.0,
+    "description": "华硕 无畏Pro15，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "OLED屏幕",
+      "指纹电源键",
+      "人脸识别",
+      "高分高刷屏"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "laptop_020",
+    "name": "Apple MacBook Air 15 M4",
+    "brand": "Apple",
+    "category": "笔记本电脑",
+    "price": 4140.0,
+    "description": "Apple MacBook Air 15 M4，14英寸3K OLED屏，办公娱乐两不误，轻薄便携，性能可靠。",
+    "specifications": "14英寸3K OLED屏 | Intel Core Ultra 9 | 32GB RAM | 1TB SSD | 75Wh电池",
+    "features": [
+      "独立显卡",
+      "32GB大内存",
+      "触控屏",
+      "指纹电源键",
+      "长续航"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_001",
+    "name": "森海塞尔 HD 660S2",
+    "brand": "森海塞尔",
+    "category": "耳机/音频",
+    "price": 900.0,
+    "description": "森海塞尔 HD 660S2，30小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "30小时续航 | Hi-Res金标认证 | LDAC传输 | -40dB主动降噪 | 支持快充",
+    "features": [
+      "LDAC高清传输",
+      "空间音频",
+      "多点连接",
+      "主动降噪",
+      "通话降噪"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_002",
+    "name": "华为 FreeBuds Pro 3",
+    "brand": "华为",
+    "category": "耳机/音频",
+    "price": 1530.0,
+    "description": "华为 FreeBuds Pro 3，30小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "30小时续航 | Hi-Res金标认证 | LDAC传输 | -40dB主动降噪 | 支持快充",
+    "features": [
+      "空间音频",
+      "LDAC高清传输",
+      "人体工学设计",
+      "主动降噪",
+      "超长续航"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_003",
+    "name": "漫步者 W820NB空间音频版",
+    "brand": "漫步者",
+    "category": "耳机/音频",
+    "price": 130.0,
+    "description": "漫步者 W820NB空间音频版，40小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "40小时续航 | 40mm驱动单元 | 有线无线双模 | 折叠便携",
+    "features": [
+      "快充5分钟听2小时",
+      "超长续航",
+      "LDAC高清传输"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_004",
+    "name": "索尼 WH-ULT900N",
+    "brand": "索尼",
+    "category": "耳机/音频",
+    "price": 1990.0,
+    "description": "索尼 WH-ULT900N，24小时总续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "24小时总续航 | 蓝牙5.3 | 自适应降噪 | IPX5防水 | 入耳检测",
+    "features": [
+      "快充5分钟听2小时",
+      "主动降噪",
+      "Hi-Res金标"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_005",
+    "name": "索尼 WH-ULT900N",
+    "brand": "索尼",
+    "category": "耳机/音频",
+    "price": 410.0,
+    "description": "索尼 WH-ULT900N，40小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "40小时续航 | 40mm驱动单元 | 有线无线双模 | 折叠便携",
+    "features": [
+      "通话降噪",
+      "多点连接",
+      "LDAC高清传输",
+      "快充5分钟听2小时"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_006",
+    "name": "华为 FreeClip",
+    "brand": "华为",
+    "category": "耳机/音频",
+    "price": 2630.0,
+    "description": "华为 FreeClip，24小时总续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "24小时总续航 | 蓝牙5.3 | 自适应降噪 | IPX5防水 | 入耳检测",
+    "features": [
+      "多点连接",
+      "LDAC高清传输",
+      "主动降噪",
+      "超长续航"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_007",
+    "name": "索尼 WH-ULT900N",
+    "brand": "索尼",
+    "category": "耳机/音频",
+    "price": 1150.0,
+    "description": "索尼 WH-ULT900N，40小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "40小时续航 | 40mm驱动单元 | 有线无线双模 | 折叠便携",
+    "features": [
+      "空间音频",
+      "多点连接",
+      "超长续航",
+      "快充5分钟听2小时"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_008",
+    "name": "漫步者 NeoBuds Pro 3",
+    "brand": "漫步者",
+    "category": "耳机/音频",
+    "price": 2740.0,
+    "description": "漫步者 NeoBuds Pro 3，40小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "40小时续航 | 40mm驱动单元 | 有线无线双模 | 折叠便携",
+    "features": [
+      "Hi-Res金标",
+      "超长续航",
+      "LDAC高清传输",
+      "空间音频"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_009",
+    "name": "小米 小米骨传导耳机",
+    "brand": "小米",
+    "category": "耳机/音频",
+    "price": 1300.0,
+    "description": "小米 小米骨传导耳机，30小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "30小时续航 | Hi-Res金标认证 | LDAC传输 | -40dB主动降噪 | 支持快充",
+    "features": [
+      "快充5分钟听2小时",
+      "多点连接",
+      "LDAC高清传输",
+      "通话降噪",
+      "超长续航"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_010",
+    "name": "索尼 WH-1000XM5",
+    "brand": "索尼",
+    "category": "耳机/音频",
+    "price": 1000.0,
+    "description": "索尼 WH-1000XM5，24小时总续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "24小时总续航 | 蓝牙5.3 | 自适应降噪 | IPX5防水 | 入耳检测",
+    "features": [
+      "快充5分钟听2小时",
+      "IPX5防水",
+      "Hi-Res金标",
+      "人体工学设计"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_011",
+    "name": "小米 Redmi Buds 5",
+    "brand": "小米",
+    "category": "耳机/音频",
+    "price": 130.0,
+    "description": "小米 Redmi Buds 5，24小时总续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "24小时总续航 | 蓝牙5.3 | 自适应降噪 | IPX5防水 | 入耳检测",
+    "features": [
+      "Hi-Res金标",
+      "主动降噪",
+      "空间音频",
+      "快充5分钟听2小时",
+      "人体工学设计"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_012",
+    "name": "漫步者 W820NB空间音频版",
+    "brand": "漫步者",
+    "category": "耳机/音频",
+    "price": 410.0,
+    "description": "漫步者 W820NB空间音频版，24小时总续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "24小时总续航 | 蓝牙5.3 | 自适应降噪 | IPX5防水 | 入耳检测",
+    "features": [
+      "Hi-Res金标",
+      "多点连接",
+      "超长续航",
+      "LDAC高清传输",
+      "空间音频"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_013",
+    "name": "漫步者 W820NB空间音频版",
+    "brand": "漫步者",
+    "category": "耳机/音频",
+    "price": 1780.0,
+    "description": "漫步者 W820NB空间音频版，30小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "30小时续航 | Hi-Res金标认证 | LDAC传输 | -40dB主动降噪 | 支持快充",
+    "features": [
+      "主动降噪",
+      "Hi-Res金标",
+      "通话降噪",
+      "空间音频"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_014",
+    "name": "索尼 WF-1000XM5",
+    "brand": "索尼",
+    "category": "耳机/音频",
+    "price": 130.0,
+    "description": "索尼 WF-1000XM5，30小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "30小时续航 | Hi-Res金标认证 | LDAC传输 | -40dB主动降噪 | 支持快充",
+    "features": [
+      "Hi-Res金标",
+      "IPX5防水",
+      "超长续航",
+      "通话降噪"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_015",
+    "name": "华为 FreeClip",
+    "brand": "华为",
+    "category": "耳机/音频",
+    "price": 1350.0,
+    "description": "华为 FreeClip，24小时总续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "24小时总续航 | 蓝牙5.3 | 自适应降噪 | IPX5防水 | 入耳检测",
+    "features": [
+      "多点连接",
+      "快充5分钟听2小时",
+      "通话降噪",
+      "人体工学设计"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_016",
+    "name": "漫步者 LolliPods Pro",
+    "brand": "漫步者",
+    "category": "耳机/音频",
+    "price": 350.0,
+    "description": "漫步者 LolliPods Pro，40小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "40小时续航 | 40mm驱动单元 | 有线无线双模 | 折叠便携",
+    "features": [
+      "多点连接",
+      "LDAC高清传输",
+      "空间音频"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_017",
+    "name": "漫步者 NeoBuds Pro 3",
+    "brand": "漫步者",
+    "category": "耳机/音频",
+    "price": 1900.0,
+    "description": "漫步者 NeoBuds Pro 3，24小时总续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "24小时总续航 | 蓝牙5.3 | 自适应降噪 | IPX5防水 | 入耳检测",
+    "features": [
+      "人体工学设计",
+      "通话降噪",
+      "多点连接",
+      "LDAC高清传输",
+      "主动降噪"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_018",
+    "name": "漫步者 LolliPods Pro",
+    "brand": "漫步者",
+    "category": "耳机/音频",
+    "price": 450.0,
+    "description": "漫步者 LolliPods Pro，30小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "30小时续航 | Hi-Res金标认证 | LDAC传输 | -40dB主动降噪 | 支持快充",
+    "features": [
+      "多点连接",
+      "超长续航",
+      "空间音频"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_019",
+    "name": "索尼 WH-ULT900N",
+    "brand": "索尼",
+    "category": "耳机/音频",
+    "price": 640.0,
+    "description": "索尼 WH-ULT900N，40小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "40小时续航 | 40mm驱动单元 | 有线无线双模 | 折叠便携",
+    "features": [
+      "超长续航",
+      "多点连接",
+      "Hi-Res金标",
+      "主动降噪",
+      "快充5分钟听2小时"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "earphone_020",
+    "name": "华为 FreeClip",
+    "brand": "华为",
+    "category": "耳机/音频",
+    "price": 1850.0,
+    "description": "华为 FreeClip，40小时续航，音质出色，降噪强大，日常通勤和办公的理想选择。",
+    "specifications": "40小时续航 | 40mm驱动单元 | 有线无线双模 | 折叠便携",
+    "features": [
+      "主动降噪",
+      "多点连接",
+      "人体工学设计"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_001",
+    "name": "华为 WATCH GT 4",
+    "brand": "华为",
+    "category": "智能手表",
+    "price": 2260.0,
+    "description": "华为 WATCH GT 4，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "睡眠分析",
+      "ECG心电图",
+      "体温检测",
+      "心率血氧监测"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_002",
+    "name": "Apple Apple Watch Ultra 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 2730.0,
+    "description": "Apple Apple Watch Ultra 3，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "eSIM独立通话",
+      "卫星定位",
+      "运动模式丰富",
+      "蓝牙通话"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_003",
+    "name": "华为 WATCH D2",
+    "brand": "华为",
+    "category": "智能手表",
+    "price": 1320.0,
+    "description": "华为 WATCH D2，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "运动模式丰富",
+      "ECG心电图",
+      "体温检测"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_004",
+    "name": "小米 Watch S3",
+    "brand": "小米",
+    "category": "智能手表",
+    "price": 1980.0,
+    "description": "小米 Watch S3，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "AMOLED屏幕",
+      "睡眠分析",
+      "蓝牙通话"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_005",
+    "name": "三星 Galaxy Watch Ultra",
+    "brand": "三星",
+    "category": "智能手表",
+    "price": 1080.0,
+    "description": "三星 Galaxy Watch Ultra，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "心率血氧监测",
+      "长续航",
+      "运动模式丰富",
+      "卫星定位",
+      "eSIM独立通话"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_006",
+    "name": "华为 WATCH Ultimate",
+    "brand": "华为",
+    "category": "智能手表",
+    "price": 1760.0,
+    "description": "华为 WATCH Ultimate，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "eSIM独立通话",
+      "AMOLED屏幕",
+      "心率血氧监测",
+      "体温检测"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_007",
+    "name": "OPPO Watch X2",
+    "brand": "OPPO",
+    "category": "智能手表",
+    "price": 2700.0,
+    "description": "OPPO Watch X2，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "AMOLED屏幕",
+      "蓝牙通话",
+      "体温检测",
+      "睡眠分析",
+      "运动模式丰富"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_008",
+    "name": "小米 小米手环8 Pro",
+    "brand": "小米",
+    "category": "智能手表",
+    "price": 1050.0,
+    "description": "小米 小米手环8 Pro，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "睡眠分析",
+      "长续航",
+      "蓝牙通话",
+      "eSIM独立通话",
+      "AMOLED屏幕"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_009",
+    "name": "华为 WATCH D2",
+    "brand": "华为",
+    "category": "智能手表",
+    "price": 640.0,
+    "description": "华为 WATCH D2，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "AMOLED屏幕",
+      "睡眠分析",
+      "卫星定位"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_010",
+    "name": "三星 Galaxy Watch7",
+    "brand": "三星",
+    "category": "智能手表",
+    "price": 1470.0,
+    "description": "三星 Galaxy Watch7，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "eSIM独立通话",
+      "蓝牙通话",
+      "AMOLED屏幕",
+      "睡眠分析"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_011",
+    "name": "Apple Apple Watch Ultra 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 790.0,
+    "description": "Apple Apple Watch Ultra 3，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "ECG心电图",
+      "体温检测",
+      "长续航",
+      "运动模式丰富",
+      "心率血氧监测"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_012",
+    "name": "Apple Apple Watch SE 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 2870.0,
+    "description": "Apple Apple Watch SE 3，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "长续航",
+      "AMOLED屏幕",
+      "ECG心电图",
+      "体温检测"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_013",
+    "name": "Apple Apple Watch Ultra 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 1500.0,
+    "description": "Apple Apple Watch Ultra 3，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "运动模式丰富",
+      "eSIM独立通话",
+      "睡眠分析"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_014",
+    "name": "Apple Apple Watch SE 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 3190.0,
+    "description": "Apple Apple Watch SE 3，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "运动模式丰富",
+      "体温检测",
+      "AMOLED屏幕",
+      "长续航"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_015",
+    "name": "Apple Apple Watch Ultra 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 550.0,
+    "description": "Apple Apple Watch Ultra 3，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "蓝牙通话",
+      "睡眠分析",
+      "长续航",
+      "心率血氧监测"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_016",
+    "name": "Apple Apple Watch SE 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 1320.0,
+    "description": "Apple Apple Watch SE 3，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "长续航",
+      "ECG心电图",
+      "AMOLED屏幕"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_017",
+    "name": "OPPO Watch Free 3",
+    "brand": "OPPO",
+    "category": "智能手表",
+    "price": 3200.0,
+    "description": "OPPO Watch Free 3，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "睡眠分析",
+      "卫星定位",
+      "ECG心电图",
+      "AMOLED屏幕",
+      "运动模式丰富"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_018",
+    "name": "三星 Galaxy Fit3",
+    "brand": "三星",
+    "category": "智能手表",
+    "price": 1780.0,
+    "description": "三星 Galaxy Fit3，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "长续航",
+      "蓝牙通话",
+      "eSIM独立通话",
+      "AMOLED屏幕"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_019",
+    "name": "Apple Apple Watch SE 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 1390.0,
+    "description": "Apple Apple Watch SE 3，1.43英寸AMOLED屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.43英寸AMOLED屏幕 | 14天续航 | GPS+北斗 | 100+运动模式 | 5ATM防水",
+    "features": [
+      "心率血氧监测",
+      "AMOLED屏幕",
+      "体温检测",
+      "蓝牙通话"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "watch_020",
+    "name": "Apple Apple Watch SE 3",
+    "brand": "Apple",
+    "category": "智能手表",
+    "price": 1450.0,
+    "description": "Apple Apple Watch SE 3，1.5英寸LTPO屏幕，健康管理和运动追踪全能助手，时尚外观。",
+    "specifications": "1.5英寸LTPO屏幕 | 7天续航 | eSIM独立通话 | 血氧+ECG | IP6X",
+    "features": [
+      "ECG心电图",
+      "蓝牙通话",
+      "卫星定位"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_001",
+    "name": "尼康 Z6 III",
+    "brand": "尼康",
+    "category": "相机",
+    "price": 11310.0,
+    "description": "尼康 Z6 III，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "AI对焦",
+      "翻转屏",
+      "机身防抖"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_002",
+    "name": "索尼 RX100 VII",
+    "brand": "索尼",
+    "category": "相机",
+    "price": 13850.0,
+    "description": "索尼 RX100 VII，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "机身防抖",
+      "4K120p视频",
+      "Wi-Fi图传"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_003",
+    "name": "富士 X-S20",
+    "brand": "富士",
+    "category": "相机",
+    "price": 6950.0,
+    "description": "富士 X-S20，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "4K120p视频",
+      "Wi-Fi图传",
+      "全画幅传感器",
+      "机身防抖",
+      "双卡槽"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_004",
+    "name": "索尼 ZV-E10 II",
+    "brand": "索尼",
+    "category": "相机",
+    "price": 2280.0,
+    "description": "索尼 ZV-E10 II，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "Wi-Fi图传",
+      "全画幅传感器",
+      "4K120p视频",
+      "防尘防滴",
+      "机身防抖"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_005",
+    "name": "佳能 EOS R50",
+    "brand": "佳能",
+    "category": "相机",
+    "price": 3460.0,
+    "description": "佳能 EOS R50，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "全画幅传感器",
+      "AI对焦",
+      "4K120p视频",
+      "翻转屏",
+      "机身防抖"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_006",
+    "name": "尼康 Zf",
+    "brand": "尼康",
+    "category": "相机",
+    "price": 11570.0,
+    "description": "尼康 Zf，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "4K120p视频",
+      "翻转屏",
+      "Wi-Fi图传",
+      "高速连拍"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_007",
+    "name": "索尼 A7M4",
+    "brand": "索尼",
+    "category": "相机",
+    "price": 12510.0,
+    "description": "索尼 A7M4，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "双卡槽",
+      "翻转屏",
+      "防尘防滴"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_008",
+    "name": "尼康 Z30",
+    "brand": "尼康",
+    "category": "相机",
+    "price": 10240.0,
+    "description": "尼康 Z30，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "防尘防滴",
+      "4K120p视频",
+      "电子取景器",
+      "Wi-Fi图传"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_009",
+    "name": "佳能 PowerShot G7X III",
+    "brand": "佳能",
+    "category": "相机",
+    "price": 4190.0,
+    "description": "佳能 PowerShot G7X III，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "翻转屏",
+      "4K120p视频",
+      "全画幅传感器"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_010",
+    "name": "富士 X100VI",
+    "brand": "富士",
+    "category": "相机",
+    "price": 7360.0,
+    "description": "富士 X100VI，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "Wi-Fi图传",
+      "4K120p视频",
+      "全画幅传感器",
+      "机身防抖",
+      "AI对焦"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_011",
+    "name": "佳能 EOS R6 Mark II",
+    "brand": "佳能",
+    "category": "相机",
+    "price": 3440.0,
+    "description": "佳能 EOS R6 Mark II，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "双卡槽",
+      "防尘防滴",
+      "AI对焦",
+      "全画幅传感器"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_012",
+    "name": "尼康 Zf",
+    "brand": "尼康",
+    "category": "相机",
+    "price": 10390.0,
+    "description": "尼康 Zf，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "AI对焦",
+      "全画幅传感器",
+      "机身防抖"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_013",
+    "name": "佳能 EOS R8",
+    "brand": "佳能",
+    "category": "相机",
+    "price": 13790.0,
+    "description": "佳能 EOS R8，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "防尘防滴",
+      "翻转屏",
+      "全画幅传感器"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_014",
+    "name": "富士 X-S20",
+    "brand": "富士",
+    "category": "相机",
+    "price": 8260.0,
+    "description": "富士 X-S20，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "全画幅传感器",
+      "双卡槽",
+      "防尘防滴"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_015",
+    "name": "索尼 A7R5",
+    "brand": "索尼",
+    "category": "相机",
+    "price": 6860.0,
+    "description": "索尼 A7R5，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "双卡槽",
+      "AI对焦",
+      "高速连拍",
+      "翻转屏"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_016",
+    "name": "佳能 PowerShot G7X III",
+    "brand": "佳能",
+    "category": "相机",
+    "price": 7670.0,
+    "description": "佳能 PowerShot G7X III，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "AI对焦",
+      "机身防抖",
+      "电子取景器",
+      "双卡槽",
+      "Wi-Fi图传"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_017",
+    "name": "富士 X100VI",
+    "brand": "富士",
+    "category": "相机",
+    "price": 5660.0,
+    "description": "富士 X100VI，APS-C画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "APS-C画幅 | 2600万像素 | 机身防抖 | 4K120p | 3英寸翻转屏",
+    "features": [
+      "机身防抖",
+      "AI对焦",
+      "翻转屏",
+      "电子取景器"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_018",
+    "name": "佳能 EOS R8",
+    "brand": "佳能",
+    "category": "相机",
+    "price": 11400.0,
+    "description": "佳能 EOS R8，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "电子取景器",
+      "机身防抖",
+      "4K120p视频"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_019",
+    "name": "富士 X-T5",
+    "brand": "富士",
+    "category": "相机",
+    "price": 10280.0,
+    "description": "富士 X-T5，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "4K120p视频",
+      "电子取景器",
+      "双卡槽",
+      "防尘防滴",
+      "翻转屏"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "camera_020",
+    "name": "索尼 RX100 VII",
+    "brand": "索尼",
+    "category": "相机",
+    "price": 11560.0,
+    "description": "索尼 RX100 VII，3300万像素全画幅，画质出众，对焦迅速，摄影爱好者的理想选择。",
+    "specifications": "3300万像素全画幅 | 五轴防抖 | 4K60p视频 | 759点相位对焦 | 双卡槽",
+    "features": [
+      "双卡槽",
+      "全画幅传感器",
+      "4K120p视频",
+      "高速连拍"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_001",
+    "name": "海尔 洗衣机 G10028BD14LS",
+    "brand": "海尔",
+    "category": "家电",
+    "price": 4950.0,
+    "description": "海尔 洗衣机 G10028BD14LS，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "高温杀菌",
+      "变频技术",
+      "静音运行",
+      "多重过滤"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_002",
+    "name": "戴森 吸尘器 V15 Detect",
+    "brand": "戴森",
+    "category": "家电",
+    "price": 800.0,
+    "description": "戴森 吸尘器 V15 Detect，大容量，节能环保，操作便捷，提升生活品质。",
+    "specifications": "大容量 | 一级能效 | 高温杀菌 | 变频电机 | 10年包修",
+    "features": [
+      "节能省电",
+      "高温杀菌",
+      "变频技术"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_003",
+    "name": "美的 扫地机器人 V15 Pro",
+    "brand": "美的",
+    "category": "家电",
+    "price": 3990.0,
+    "description": "美的 扫地机器人 V15 Pro，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "一级能效",
+      "大容量",
+      "节能省电"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_004",
+    "name": "戴森 空气净化器 Big+Quiet",
+    "brand": "戴森",
+    "category": "家电",
+    "price": 5890.0,
+    "description": "戴森 空气净化器 Big+Quiet，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "高温杀菌",
+      "快速加热",
+      "智能控制APP"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_005",
+    "name": "海尔 洗衣机 G10028BD14LS",
+    "brand": "海尔",
+    "category": "家电",
+    "price": 3940.0,
+    "description": "海尔 洗衣机 G10028BD14LS，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "智能控制APP",
+      "大容量",
+      "快速加热",
+      "高温杀菌"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_006",
+    "name": "戴森 吸尘器 V15 Detect",
+    "brand": "戴森",
+    "category": "家电",
+    "price": 5320.0,
+    "description": "戴森 吸尘器 V15 Detect，大容量，节能环保，操作便捷，提升生活品质。",
+    "specifications": "大容量 | 一级能效 | 高温杀菌 | 变频电机 | 10年包修",
+    "features": [
+      "自清洁",
+      "大容量",
+      "智能控制APP"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_007",
+    "name": "美的 扫地机器人 V15 Pro",
+    "brand": "美的",
+    "category": "家电",
+    "price": 3590.0,
+    "description": "美的 扫地机器人 V15 Pro，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "自清洁",
+      "大容量",
+      "节能省电"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_008",
+    "name": "格力 空调扇 KS-0701D",
+    "brand": "格力",
+    "category": "家电",
+    "price": 8870.0,
+    "description": "格力 空调扇 KS-0701D，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "自清洁",
+      "快速加热",
+      "多重过滤"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_009",
+    "name": "美的 扫地机器人 V15 Pro",
+    "brand": "美的",
+    "category": "家电",
+    "price": 7910.0,
+    "description": "美的 扫地机器人 V15 Pro，大容量，节能环保，操作便捷，提升生活品质。",
+    "specifications": "大容量 | 一级能效 | 高温杀菌 | 变频电机 | 10年包修",
+    "features": [
+      "大容量",
+      "节能省电",
+      "静音运行",
+      "高温杀菌",
+      "智能控制APP"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_010",
+    "name": "海尔 热水器 JSQ31-16KL7",
+    "brand": "海尔",
+    "category": "家电",
+    "price": 2380.0,
+    "description": "海尔 热水器 JSQ31-16KL7，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "变频技术",
+      "节能省电",
+      "智能控制APP"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_011",
+    "name": "海尔 空调 劲爽 3匹",
+    "brand": "海尔",
+    "category": "家电",
+    "price": 2280.0,
+    "description": "海尔 空调 劲爽 3匹，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "变频技术",
+      "快速加热",
+      "大容量",
+      "一级能效"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_012",
+    "name": "格力 空调扇 KS-0701D",
+    "brand": "格力",
+    "category": "家电",
+    "price": 5910.0,
+    "description": "格力 空调扇 KS-0701D，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "一级能效",
+      "大容量",
+      "自清洁",
+      "变频技术",
+      "节能省电"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_013",
+    "name": "格力 空调扇 KS-0701D",
+    "brand": "格力",
+    "category": "家电",
+    "price": 1820.0,
+    "description": "格力 空调扇 KS-0701D，大容量，节能环保，操作便捷，提升生活品质。",
+    "specifications": "大容量 | 一级能效 | 高温杀菌 | 变频电机 | 10年包修",
+    "features": [
+      "节能省电",
+      "大容量",
+      "一级能效",
+      "静音运行"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_014",
+    "name": "格力 空调 云锦-III",
+    "brand": "格力",
+    "category": "家电",
+    "price": 8110.0,
+    "description": "格力 空调 云锦-III，大容量，节能环保，操作便捷，提升生活品质。",
+    "specifications": "大容量 | 一级能效 | 高温杀菌 | 变频电机 | 10年包修",
+    "features": [
+      "快速加热",
+      "节能省电",
+      "一级能效"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_015",
+    "name": "美的 冰箱 BCD-508WTPZM",
+    "brand": "美的",
+    "category": "家电",
+    "price": 7010.0,
+    "description": "美的 冰箱 BCD-508WTPZM，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "静音运行",
+      "自清洁",
+      "变频技术"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_016",
+    "name": "戴森 空气净化器 Big+Quiet",
+    "brand": "戴森",
+    "category": "家电",
+    "price": 3630.0,
+    "description": "戴森 空气净化器 Big+Quiet，大容量，节能环保，操作便捷，提升生活品质。",
+    "specifications": "大容量 | 一级能效 | 高温杀菌 | 变频电机 | 10年包修",
+    "features": [
+      "变频技术",
+      "节能省电",
+      "一级能效",
+      "智能控制APP"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_017",
+    "name": "格力 空调扇 KS-0701D",
+    "brand": "格力",
+    "category": "家电",
+    "price": 7160.0,
+    "description": "格力 空调扇 KS-0701D，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "高温杀菌",
+      "快速加热",
+      "静音运行",
+      "自清洁",
+      "一级能效"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_018",
+    "name": "小米 电视 S Pro 85",
+    "brand": "小米",
+    "category": "家电",
+    "price": 8540.0,
+    "description": "小米 电视 S Pro 85，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "静音运行",
+      "智能控制APP",
+      "节能省电",
+      "快速加热"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_019",
+    "name": "美的 空调 酷省电 Pro",
+    "brand": "美的",
+    "category": "家电",
+    "price": 1130.0,
+    "description": "美的 空调 酷省电 Pro，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "一级能效",
+      "自清洁",
+      "节能省电"
+    ],
+    "image_url": ""
+  },
+  {
+    "id": "home_020",
+    "name": "格力 空调扇 KS-0701D",
+    "brand": "格力",
+    "category": "家电",
+    "price": 8400.0,
+    "description": "格力 空调扇 KS-0701D，一级能效，节能环保，操作便捷，提升生活品质。",
+    "specifications": "一级能效 | 变频技术 | 静音运行≤18dB | 智能APP远程控制 | 自清洁功能",
+    "features": [
+      "智能控制APP",
+      "节能省电",
+      "大容量",
+      "多重过滤",
+      "一级能效"
+    ],
+    "image_url": ""
+  }
+]
